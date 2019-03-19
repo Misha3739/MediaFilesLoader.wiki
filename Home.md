@@ -1,4 +1,4 @@
-1) Please create the new bucker with location at the East Cost of US. EU locations does not support required crypto algoritms and I decided not to spend time researching this issue.
+1) Please create the new bucket with location at the East Cost of US. EU locations does not support required crypto algoritms and I decided not to spend time researching this issue.
 2) Add following code to bucket's policy: 
 `{
     "Version": "2008-10-17",
